@@ -1,0 +1,1 @@
+### Add description about programming the board using [J-Link OB ARM Debugger Programmer Downloader](https://www.tanotis.com/products/tanotis-new-j-link-ob-arm-debugger-programmer-downloader-replace-v8-swd-m74?gclid=Cj0KEQjwyN7JBRCZn7LKgb3ki8kBEiQAaLEsqhYhIC7vINHVg9A5ToW137GSqtP3QphoCbgj65k6G3IaAnmG8P8HAQ)
